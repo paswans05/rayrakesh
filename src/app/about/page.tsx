@@ -7,7 +7,7 @@ import Reviews from "@/components/sections/reviews";
 
 export const metadata = {
   title: "About Rakesh Ray | Journey, Vision & Social Work",
-  description: "Learn about Rakesh Ray's background, commitment to public service, community welfare initiatives, and vision for the youth of Birgunj, Parsa, and Madhesh Province, Nepal.",
+  description: "Learn about Rakesh Ray's background, commitment to public service, community welfare initiatives, and vision for the youth of Parsa, Sarlahi, and Madhesh Province, Nepal.",
 };
 
 export default function AboutPage() {

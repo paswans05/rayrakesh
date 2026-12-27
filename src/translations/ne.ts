@@ -11,7 +11,7 @@ export const ne: Record<TranslationKey, string> = {
   "nav.register_now": "अहिले दर्ता गर्नुहोस्",
 
   // Topbar Contact Info
-  "contact.address": "जिङ्गडवा, मधेश प्रदेश, नेपाल",
+  "contact.address": "पर्सा-४ (जिङ्गर्वा), सर्लाही, मधेश प्रदेश, नेपाल",
   "contact.phone": "+९७७-९८१८८८८७२२",
   "contact.email": "erakesh.ray@gmail.com",
 
@@ -94,7 +94,7 @@ export const ne: Record<TranslationKey, string> = {
   "modal.gender_other": "खुलाउन नचाहने",
   "modal.tshirt_size": "टी-सर्ट साइज",
   "modal.address": "ठेगाना / सहर",
-  "modal.address_placeholder": "पर्सा, वीरगञ्ज, नेपाल",
+  "modal.address_placeholder": "पर्सा, सर्लाही, नेपाल",
   "modal.submit_btn": "दर्ता पेश गर्नुहोस् र कार्ड पाउनुहोस्",
   "modal.submitting_btn": "दर्ता हुँदैछ...",
   "modal.free_tag": "१००% नि:शुल्क दर्ता • रु. ५०,००० नगद पुरस्कार",
@@ -106,7 +106,7 @@ export const ne: Record<TranslationKey, string> = {
   // Footer
   "footer.quick_menu": "द्रुत मेनु",
   "footer.about_rakesh": "राकेश रायको बारेमा",
-  "footer.about_desc": "वीरगञ्ज, पर्सा, मधेश प्रदेशका युवा नेता तथा समाजसेवी। समुदाय विकास, युवा सशक्तिकरण र सामाजिक रूपान्तरणमा समर्पित।",
+  "footer.about_desc": "पर्सा-४ (जिङ्गर्वा), सर्लाही, मधेश प्रदेशका युवा नेता तथा समाजसेवी। समुदाय विकास, युवा सशक्तिकरण र सामाजिक रूपान्तरणमा समर्पित।",
   "footer.rights": "सर्वाधिकार सुरक्षित।",
 
   // General Buttons & UI

@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const post = BLOG_DATA.find((item) => item.id === id) || BLOG_DATA[0];
   return {
     title: `${post.title} - Rakesh Ray`,
-    description: post.excerpt || `Read about "${post.title}" - Insights, youth inspiration, and community perspectives from Rakesh Ray, Birgunj, Parsa.`,
+    description: post.excerpt || `Read about "${post.title}" - Insights, youth inspiration, and community perspectives from Rakesh Ray, Parsa, Sarlahi, Nepal.`,
   };
 }
 

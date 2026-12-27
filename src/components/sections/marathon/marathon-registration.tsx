@@ -574,7 +574,7 @@ export default function MarathonRegistration() {
                           type="text"
                           value={formData.address}
                           onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                          placeholder="e.g. Birgunj, Parsa"
+                          placeholder="e.g. Parsa, Sarlahi"
                           className={cn(
                             "w-full px-4 py-3 rounded-xl border bg-white text-darker text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all",
                             errors.address ? "border-danger" : "border-lighter"

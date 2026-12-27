@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "Diwali Rangoli Festival",
     "Rangoli Competition Nepal",
     "Parsa Rangoli Competition",
-    "Birgunj Rangoli",
+    "Sarlahi Rangoli",
     "Rakesh Ray Rangoli",
     "Diwali Prizes",
     "रङ्गोली प्रतियोगिता",

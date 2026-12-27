@@ -5,7 +5,7 @@ import Contact from "@/components/sections/conact";
 
 export const metadata: Metadata = {
   title: "Contact Rakesh Ray | Office & Community Outreach",
-  description: "Get in touch with Rakesh Ray's office in Jingadawa, Birgunj, Parsa, Madhesh Province, Nepal. Reach out for public service matters, community welfare, and marathon inquiries.",
+  description: "Get in touch with Rakesh Ray's office in Parsa, 4 (Jingarwa), Sarlahi, Madhesh Province, Nepal. Reach out for public service matters, community welfare, and marathon inquiries.",
 };
 
 export default function ContactPage() {

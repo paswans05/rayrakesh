@@ -6,7 +6,7 @@ import Reviews from "@/components/sections/reviews";
 
 export const metadata = {
   title: "Community Services & Public Welfare | Rakesh Ray",
-  description: "Discover public welfare services, sports development, youth empowerment, and social programs led by Rakesh Ray in Birgunj, Parsa.",
+  description: "Discover public welfare services, sports development, youth empowerment, and social programs led by Rakesh Ray in Parsa, Sarlahi, Nepal.",
 };
 
 export default function ServicesPage() {

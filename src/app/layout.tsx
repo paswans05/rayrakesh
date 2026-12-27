@@ -11,41 +11,41 @@ import "@/css/globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Rakesh Ray | Politician & Social Worker — Birgunj, Parsa, Nepal",
+    default: "Rakesh Ray | Politician & Social Worker — Parsa, Sarlahi, Nepal",
     template: "%s | Rakesh Ray",
   },
   description:
-    "Official website of Rakesh Ray, dedicated politician and social worker from Birgunj, Parsa, Madhesh Province, Nepal. Leading community development, youth empowerment, and the 15 KM Rakesh Marathon.",
+    "Official website of Rakesh Ray, dedicated politician and social worker from Parsa, 4 (Jingarwa), Sarlahi, Madhesh Province, Nepal. Leading community development, youth empowerment, and the 15 KM Rakesh Marathon.",
   keywords: [
     "Rakesh Ray",
-    "Rakesh Ray Birgunj",
+    "Rakesh Ray Sarlahi",
     "Rakesh Ray Parsa",
     "Rakesh Ray Nepal",
-    "Politician Birgunj Parsa",
+    "Politician Parsa Sarlahi",
     "Social Worker Nepal",
     "Madhesh Province Leader",
     "Rakesh Marathon",
     "15 KM Marathon Nepal",
-    "Parsa Marathon",
+    "Parsa Sarlahi Marathon",
     "Youth Empowerment Nepal",
-    "Jingadawa Parsa",
+    "Jingarwa Parsa Sarlahi",
   ],
   authors: [{ name: "Rakesh Ray" }],
   creator: "Rakesh Ray",
   publisher: "Rakesh Ray",
   openGraph: {
-    title: "Rakesh Ray | Politician & Social Worker — Birgunj, Parsa",
+    title: "Rakesh Ray | Politician & Social Worker — Parsa, Sarlahi, Nepal",
     description:
-      "Official website of Rakesh Ray, dedicated politician and social worker from Birgunj, Parsa, Madhesh Province, Nepal. Leading community initiatives, youth empowerment, and the 15 KM Rakesh Marathon.",
+      "Official website of Rakesh Ray, dedicated politician and social worker from Parsa, 4 (Jingarwa), Sarlahi, Madhesh Province, Nepal. Leading community initiatives, youth empowerment, and the 15 KM Rakesh Marathon.",
     siteName: "Rakesh Ray",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rakesh Ray | Politician & Social Worker — Birgunj, Parsa",
+    title: "Rakesh Ray | Politician & Social Worker — Parsa, Sarlahi, Nepal",
     description:
-      "Official website of Rakesh Ray — Leader, visionary, and organizer of the 15 KM Rakesh Marathon in Parsa, Madhesh Province, Nepal.",
+      "Official website of Rakesh Ray — Leader, visionary, and organizer of the 15 KM Rakesh Marathon in Parsa, Sarlahi, Madhesh Province, Nepal.",
   },
 };
 

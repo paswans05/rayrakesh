@@ -309,7 +309,7 @@ export default function RangoliSubmitModal({ isOpen, onClose, onSubmittedSuccess
                     required
                     value={address}
                     onChange={(e) => setAddress(e.target.value)}
-                    placeholder={isNepali ? "पर्सा, वीरगञ्ज, नेपाल" : "Birgunj-12, Parsa, Nepal"}
+                    placeholder={isNepali ? "पर्सा, सर्लाही, नेपाल" : "Parsa-4, Sarlahi, Nepal"}
                     className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/35 text-xs sm:text-sm focus:outline-hidden focus:border-amber-400"
                   />
                 </div>

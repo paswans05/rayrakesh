@@ -5,7 +5,7 @@ import BlogAll from "@/components/sections/blog-all";
 
 export const metadata: Metadata = {
   title: "News & Community Articles | Rakesh Ray",
-  description: "Read the latest updates, social welfare articles, marathon highlights, and community development stories from Rakesh Ray in Birgunj, Parsa.",
+  description: "Read the latest updates, social welfare articles, marathon highlights, and community development stories from Rakesh Ray in Parsa, Sarlahi, Nepal.",
 };
 
 export default function BlogPage() {

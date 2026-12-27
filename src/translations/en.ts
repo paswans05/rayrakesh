@@ -92,7 +92,7 @@ export const en = {
   "modal.gender_other": "Prefer not to say",
   "modal.tshirt_size": "T-Shirt Size",
   "modal.address": "City / Address",
-  "modal.address_placeholder": "Parsa, Birgunj, Nepal",
+  "modal.address_placeholder": "Parsa, Sarlahi, Nepal",
   "modal.submit_btn": "Register & Get Digital Pass",
   "modal.submitting_btn": "Registering Runner...",
   "modal.free_tag": "100% Free Entry • NPR 50,000 in Prizes",
@@ -104,7 +104,7 @@ export const en = {
   // Footer
   "footer.quick_menu": "Quick Menu",
   "footer.about_rakesh": "About Rakesh Ray",
-  "footer.about_desc": "Dedicated politician and social worker from Birgunj, Parsa, Madhesh Province, Nepal. Committed to youth empowerment, health, and community progress.",
+  "footer.about_desc": "Dedicated politician and social worker from Parsa, 4 (Jingarwa), Sarlahi, Madhesh Province, Nepal. Committed to youth empowerment, health, and community progress.",
   "footer.rights": "All rights reserved.",
 
   // General Buttons & UI
