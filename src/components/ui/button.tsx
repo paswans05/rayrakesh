@@ -5,24 +5,24 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "@/lib/utils"
 
 export const buttonVariants = cva(
-  "group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap border-1 border-transparent bg-clip-padding transition-all outline-none select-none cursor-pointer focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 tracking-[.5px]",
+  "group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap border-3 border-secondary bg-clip-padding transition-all outline-none select-none cursor-pointer focus-visible:ring-3 focus-visible:ring-secondary disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 uppercase font-extrabold tracking-[0.04em]",
   {
     variants: {
       variant: {
-        default: "border-primary bg-primary text-white hover:bg-primary-dark hover:border-primary-dark fill-white",
-        darker: "border-darker bg-darker text-white hover:bg-dark hover:text-white fill-white",
-        light: "border-white bg-white text-primary hover:bg-darker hover:border-darker hover:text-white fill-primary",
-        outline: "border-white/40 text-white fill-white hover:bg-white hover:text-darker hover:fill-darker",
-        "outline-dark": "border-dark/20 text-dark hover:bg-dark/10 fill-dark",
-        "outline-primary": "border-primary text-primary hover:bg-primary hover:text-white hover:fill-white fill-primary",
-        link: "text-primary hover:text-darker",
+        default: "border-secondary bg-primary text-white hover:bg-primary-dark fill-white",
+        darker: "border-primary bg-secondary text-white hover:bg-primary hover:text-white fill-white",
+        light: "border-secondary bg-white text-secondary hover:bg-primary hover:text-white fill-secondary hover:fill-white",
+        outline: "border-white bg-transparent text-white fill-white hover:bg-primary hover:text-white hover:border-white",
+        "outline-dark": "border-secondary bg-transparent text-secondary hover:bg-secondary hover:text-white fill-secondary hover:fill-white",
+        "outline-primary": "border-primary bg-primary-lighter text-primary hover:bg-primary hover:text-white fill-primary hover:fill-white",
+        link: "border-transparent shadow-none text-secondary underline decoration-2 underline-offset-4 hover:text-primary hover:bg-transparent",
       },
       size: {
-        default: "h-10 lg:h-12 gap-4 rounded-lg px-4 lg:px-6 text-sm font-medium [&>svg]:size-4",
-        md: "h-9 lg:h-10 gap-4 rounded-lg px-4 lg:px-6 text-sm font-medium [&>svg]:size-4",
-        lg: "h-10.5 lg:h-14 gap-4 rounded-lg px-5 lg:px-7 text-sm font-medium [&>svg]:size-5",
-        xl: "h-11 lg:h-15 gap-4 rounded-lg px-5 lg:px-7 text-base lg:text-lg font-medium [&>svg]:size-6",
-        '2xl': "h-12 lg:h-16 gap-4 rounded-lg px-5 lg:px-7 text-base font-medium [&>svg]:size-6",
+        default: "h-10 lg:h-12 gap-4 rounded-none px-4 lg:px-6 text-sm font-extrabold [&>svg]:size-4",
+        md: "h-9 lg:h-10 gap-4 rounded-none px-4 lg:px-6 text-sm font-extrabold [&>svg]:size-4",
+        lg: "h-10.5 lg:h-14 gap-4 rounded-none px-5 lg:px-7 text-sm font-extrabold [&>svg]:size-5",
+        xl: "h-11 lg:h-15 gap-4 rounded-none px-5 lg:px-7 text-base lg:text-lg font-extrabold [&>svg]:size-6",
+        '2xl': "h-12 lg:h-16 gap-4 rounded-none px-5 lg:px-7 text-base font-extrabold [&>svg]:size-6",
       },
       full: {
         true: "w-full",
@@ -31,7 +31,7 @@ export const buttonVariants = cva(
         true: "w-full",
       },
       pill: {
-        true: "rounded-full",
+        true: "rounded-none",
       },
       onlyIcon: {
         true: "px-0!",
@@ -91,7 +91,7 @@ export const buttonIconVariant = cva(
         outline: "",
         "outline-dark": "",
         "outline-primary": "",
-        link: "border-primary group-hover/button:border-darker fill-primary group-hover/button:fill-white group-hover/button:bg-darker"
+        link: "border-secondary group-hover/button:border-primary fill-secondary group-hover/button:fill-white group-hover/button:bg-primary"
       },
       size: {
         default: "[&>svg]:size-4",

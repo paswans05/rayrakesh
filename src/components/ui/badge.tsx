@@ -5,19 +5,19 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "@/lib/utils"
 
 const badgeVariants = cva(
-    "group/badge inline-flex text-xs/none tracking-[1px] px-3.5 py-1.25 font-medium uppercase w-fit shrink-0 items-center justify-center overflow-hidden whitespace-nowrap [&>svg]:pointer-events-none",
+    "group/badge inline-flex text-xs/none tracking-[0.06em] px-3.5 py-1.5 font-extrabold uppercase w-fit shrink-0 items-center justify-center overflow-hidden whitespace-nowrap border-2 border-secondary rounded-none shadow-[2px_2px_0px_#003893] [&>svg]:pointer-events-none",
     {
         variants: {
             variant: {
-                default: "bg-primary text-darker",
-                dark: "bg-dark text-white",
+                default: "bg-primary text-white",
+                dark: "bg-secondary text-white",
                 darker: "bg-darker text-white",
             },
             pill: {
-                true: "rounded-full"
+                true: "rounded-none"
             },
             outline: {
-                true: "border border-transparent bg-transparent"
+                true: "border-2 border-secondary bg-white text-secondary"
             }
         },
         defaultVariants: {

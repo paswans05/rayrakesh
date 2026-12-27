@@ -6,6 +6,7 @@ import { NavbarProvider } from "@/context/navbar-context";
 import { RegistrationModalProvider } from "@/context/registration-modal-context";
 import MarathonRegistrationModal from "@/components/sections/marathon/marathon-registration-modal";
 import { LanguageProvider } from "@/context/language-context";
+import { ThemeProvider } from "@/context/theme-context";
 import Preloader from "@/components/ui/preloader";
 import "@/css/globals.css";
 
@@ -55,21 +56,30 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`h-full antialiased`}>
+    <html lang="en" data-theme="light" suppressHydrationWarning={true} className={`h-full antialiased`}>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('erakesh_theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);if(t==='dark'){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`,
+          }}
+        />
+      </head>
       <body suppressHydrationWarning={true} className={`min-h-full flex flex-col text-body`}>
         <Preloader />
-        <LanguageProvider>
-          <NavbarProvider>
-            <RegistrationModalProvider>
-              <TooltipProvider>
-                <Navbar />
-                {children}
-                <Footer />
-                <MarathonRegistrationModal />
-              </TooltipProvider>
-            </RegistrationModalProvider>
-          </NavbarProvider>
-        </LanguageProvider>
+        <ThemeProvider>
+          <LanguageProvider>
+            <NavbarProvider>
+              <RegistrationModalProvider>
+                <TooltipProvider>
+                  <Navbar />
+                  {children}
+                  <Footer />
+                  <MarathonRegistrationModal />
+                </TooltipProvider>
+              </RegistrationModalProvider>
+            </NavbarProvider>
+          </LanguageProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

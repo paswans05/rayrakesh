@@ -1,0 +1,535 @@
+/* ==========================================================================
+   NEO-BRUTALISM GLOBAL THEME — NEPAL FLAG PALETTE
+   Crimson Red (#DC143C) • Royal Blue (#003893) • Pure White (#FFFFFF)
+   Applied across every page with Light & Dark toggle support.
+   ========================================================================== */
+
+:root {
+  --brutal-red: #DC143C;
+  --brutal-red-dark: #B01030;
+  --brutal-red-light: #FF3B5C;
+  --brutal-blue: #003893;
+  --brutal-blue-dark: #002666;
+  --brutal-ink: #061329;
+  --brutal-canvas: #F5F7FC;
+  --brutal-border-color: #003893;
+  --brutal-border: 3px solid #003893;
+  --brutal-border-sm: 2px solid #003893;
+  --brutal-shadow-sm: 3px 3px 0px #003893;
+  --brutal-shadow: 5px 5px 0px #003893;
+  --brutal-shadow-lg: 8px 8px 0px #003893;
+}
+
+/* ── Global Raw Canvas Background with Subtle Nepal-Blue Grid ── */
+html {
+  background-color: var(--brutal-canvas);
+}
+
+body {
+  background-color: var(--brutal-canvas);
+  color: var(--brutal-ink);
+  background-image:
+    linear-gradient(to right, rgba(0, 56, 147, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 56, 147, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* ── Stark, Bold Headings ── */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.heading {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* High-contrast selection */
+::selection {
+  background-color: var(--brutal-red);
+  color: #FFFFFF;
+}
+
+/* ── Global Sharp Brutalist Corners (0px) ── */
+.rounded-sm,
+.rounded,
+.rounded-md,
+.rounded-lg,
+.rounded-xl,
+.rounded-2xl,
+.rounded-3xl,
+.rounded-\(--radius\),
+.rounded-\[inherit\] {
+  border-radius: 0px !important;
+}
+
+[data-slot="avatar"],
+[data-slot="avatar"] img {
+  border-radius: 0px !important;
+  border: 2px solid var(--brutal-border-color);
+}
+
+/* ── Hard Offset Brutalist Shadows ── */
+.shadow-sm,
+.shadow,
+.shadow-md {
+  box-shadow: var(--brutal-shadow-sm) !important;
+}
+
+.shadow-lg,
+.shadow-xl {
+  box-shadow: var(--brutal-shadow) !important;
+}
+
+.shadow-2xl {
+  box-shadow: var(--brutal-shadow-lg) !important;
+}
+
+/* ── Global Brutalist Buttons ── */
+[data-slot="button"] {
+  border-radius: 0px !important;
+  text-transform: uppercase;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease, color 0.12s ease !important;
+}
+
+[data-slot="button"]:not([class*="h-auto!"]) {
+  border: 3px solid var(--brutal-border-color) !important;
+  box-shadow: var(--brutal-shadow-sm) !important;
+}
+
+[data-slot="button"]:not([class*="h-auto!"]):hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--brutal-shadow) !important;
+}
+
+[data-slot="button"]:not([class*="h-auto!"]):active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px var(--brutal-border-color) !important;
+}
+
+/* ── Cards, Panels & Badges ── */
+[data-slot="card"] {
+  border: 3px solid var(--brutal-border-color) !important;
+  border-radius: 0px !important;
+  box-shadow: var(--brutal-shadow) !important;
+}
+
+[data-slot="badge"] {
+  border: 2px solid var(--brutal-border-color) !important;
+  border-radius: 0px !important;
+  box-shadow: 2px 2px 0px var(--brutal-border-color) !important;
+  font-weight: 800 !important;
+}
+
+/* ── Inputs, Selects & Textareas ── */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+select,
+textarea {
+  border: 2.5px solid var(--brutal-border-color) !important;
+  border-radius: 0px !important;
+  box-shadow: 3px 3px 0px var(--brutal-border-color);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus,
+select:focus,
+textarea:focus {
+  outline: none !important;
+  box-shadow: 5px 5px 0px var(--brutal-red) !important;
+  transform: translate(-1px, -1px);
+  border-color: var(--brutal-blue) !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  border: 2px solid var(--brutal-border-color) !important;
+  border-radius: 0px !important;
+}
+
+/* ── Hero & Page Header Frames ── */
+header.relative,
+header > div[class*="rounded"] {
+  isolation: isolate;
+  background-color: #061329;
+  border: 3px solid var(--brutal-blue);
+  box-shadow: var(--brutal-shadow-lg);
+}
+
+/* ── Remove Soft Glassmorphism Blurs ── */
+.backdrop-blur-sm,
+.backdrop-blur-md,
+.backdrop-blur-lg,
+.backdrop-blur-xl,
+.backdrop-blur-\[1px\],
+.backdrop-blur-\[4px\] {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* ── Modals & Dialogs ── */
+[role="dialog"] > div {
+  border: 4px solid var(--brutal-blue) !important;
+  border-radius: 0px !important;
+  box-shadow: 10px 10px 0px var(--brutal-red) !important;
+}
+
+/* ── Mobile Drawer Framing ── */
+aside[aria-hidden] {
+  border-left: 4px solid var(--brutal-blue) !important;
+  box-shadow: -8px 0px 0px var(--brutal-red) !important;
+}
+
+/* ── Footer Framing ── */
+footer {
+  isolation: isolate;
+  background-color: #061329 !important;
+  color: #FFFFFF !important;
+  border: 3px solid var(--brutal-blue) !important;
+  border-top: 5px solid var(--brutal-red) !important;
+  box-shadow: var(--brutal-shadow-lg);
+}
+
+/* ── Accordion Brutalist Styling ── */
+[data-slot="accordion-item"] {
+  border: 2.5px solid var(--brutal-blue) !important;
+  border-radius: 0px !important;
+  box-shadow: 4px 4px 0px var(--brutal-blue);
+  margin-bottom: 12px;
+}
+
+/* ── Tables ── */
+table {
+  border: 3px solid var(--brutal-border-color);
+}
+
+th {
+  border-bottom: 3px solid var(--brutal-border-color) !important;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+td {
+  border-bottom: 2px solid rgba(0, 56, 147, 0.2);
+}
+
+/* ── Sharp Corners on Large Pills/Buttons ── */
+button.rounded-full,
+a.rounded-full,
+span.rounded-full:not([class*="size-1"]):not([class*="size-2"]):not([class*="size-3"]) {
+  border-radius: 0px !important;
+}
+
+/* Keep small status dots circular */
+span[class*="size-1"].rounded-full,
+span[class*="size-2"].rounded-full,
+span[class*="size-2.5"].rounded-full,
+span[class*="size-3"].rounded-full {
+  border-radius: 9999px !important;
+}
+
+.aspect-video,
+.aspect-square,
+.aspect-\[4\/3\] {
+  border: 2px solid var(--brutal-border-color);
+}
+
+/* ==========================================================================
+   LIGHT MODE TEXT & SURFACE CONTRAST ([data-theme="light"])
+   Ensures hardcoded dark sections (e.g. Marathon Gallery/Community/Route)
+   switch cleanly to crisp dark text on light backgrounds in Light Mode,
+   while keeping Hero banners, Footer, and Red/Blue buttons high-contrast.
+   ========================================================================== */
+
+html[data-theme="light"] main section.bg-darker,
+html[data-theme="light"] main section.bg-dark,
+html[data-theme="light"] main section[class*="bg-[#0"],
+html[data-theme="light"] main section[class*="bg-slate-9"] {
+  background-color: #FFFFFF !important;
+  color: #061329 !important;
+  border-top: 3px solid #003893;
+  border-bottom: 3px solid #003893;
+}
+
+/* Inner cards/boxes inside light-flipped sections */
+html[data-theme="light"] main section.bg-darker :is(.bg-white\/5, .bg-white\/10, .bg-darker, .bg-slate-900, .bg-slate-950, [class*="bg-[#0"], [class*="bg-[#1"]),
+html[data-theme="light"] main section[class*="bg-[#0"] :is(.bg-white\/5, .bg-white\/10, .bg-darker, .bg-slate-900, .bg-slate-950, [class*="bg-[#0"], [class*="bg-[#1"]),
+html[data-theme="light"] main section[class*="bg-slate-9"] :is(.bg-white\/5, .bg-white\/10, .bg-darker, .bg-slate-900, .bg-slate-950, [class*="bg-[#0"], [class*="bg-[#1"]) {
+  background-color: #F5F7FC !important;
+  border-color: #003893 !important;
+}
+
+/* Headings & body text inside light-flipped sections */
+html[data-theme="light"] main section:is(.bg-darker, .bg-dark, [class*="bg-[#0"], [class*="bg-slate-9"]) :is(h1, h2, h3, h4, h5, h6, p, blockquote, span, strong, div, a, button):not([class*="bg-primary"]):not([class*="bg-secondary"]):not([class*="bg-emerald-500"]):not([class*="bg-[#DC143C]"]):not([class*="bg-[#003893]"]):not([class*="text-primary"]):not([class*="text-emerald"]):not([class*="text-amber"]):not([class*="text-red"]):not([data-slot="badge"]) {
+  color: #061329;
+}
+
+/* Override light text utilities inside light-flipped sections (skip gallery photo overlays & filled buttons) */
+html[data-theme="light"] main section:is(.bg-darker, .bg-dark, [class*="bg-[#0"], [class*="bg-slate-9"]) :is(.text-white, .text-white\/90, .text-white\/85, .text-white\/80, .text-white\/75, .text-white\/70, .text-white\/60, .text-white\/50, .text-slate-200, .text-slate-300, .text-slate-400) {
+  color: #061329 !important;
+}
+
+/* Preserve white text on solid crimson / royal-blue / emerald buttons & photo caption overlays */
+html[data-theme="light"] main section :is(.bg-primary, .bg-secondary, [class*="bg-[#DC143C]"], [class*="bg-[#003893]"], [data-slot="button"].bg-primary, [data-slot="button"].bg-secondary, [data-slot="badge"].bg-primary, [data-slot="badge"].bg-secondary),
+html[data-theme="light"] main section :is(.bg-primary, .bg-secondary, [class*="bg-[#DC143C]"], [class*="bg-[#003893]"], [data-slot="button"].bg-primary, [data-slot="button"].bg-secondary, [data-slot="badge"].bg-primary, [data-slot="badge"].bg-secondary) * {
+  color: #FFFFFF !important;
+}
+
+/* Keep gallery photo card captions readable over dark gradient images */
+html[data-theme="light"] #gallery .group .absolute.bottom-0 h4,
+html[data-theme="light"] #gallery .group .absolute.bottom-0 p {
+  color: #FFFFFF !important;
+}
+
+/* Ensure outline buttons on light sections have dark royal-blue text */
+html[data-theme="light"] main section :is(.border-white\/20, .border-white\/25, .border-slate-700, .border-slate-800) {
+  border-color: #003893 !important;
+}
+
+/* Explicit light-mode base text color on common typography */
+html[data-theme="light"] body :is(h1, h2, h3, h4, h5, h6, p, li, label):not([class*="text-white"]):not([class*="text-primary"]):not([class*="text-secondary"]):not([class*="text-danger"]):not([class*="text-emerald"]):not([class*="text-amber"]) {
+  color: inherit;
+}
+
+/* Light-mode form fields */
+html[data-theme="light"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html[data-theme="light"] select,
+html[data-theme="light"] textarea {
+  background-color: #FFFFFF !important;
+  color: #061329 !important;
+}
+
+html[data-theme="light"] input::placeholder,
+html[data-theme="light"] textarea::placeholder {
+  color: #475569 !important;
+}
+
+/* ==========================================================================
+   DARK MODE NEO-BRUTALISM — NEPAL FLAG PALETTE ([data-theme="dark"] / .dark)
+   Deep navy-black canvas (#071022), white/blue borders, crimson shadows.
+   ========================================================================== */
+
+[data-theme="dark"],
+.dark {
+  --brutal-ink: #FFFFFF;
+  --brutal-canvas: #071022;
+  --brutal-surface: #0D1B36;
+  --brutal-surface-2: #132548;
+  --brutal-border-color: #FFFFFF;
+  --brutal-border: 3px solid #FFFFFF;
+  --brutal-border-sm: 2px solid #FFFFFF;
+  --brutal-shadow-sm: 3px 3px 0px #DC143C;
+  --brutal-shadow: 5px 5px 0px #DC143C;
+  --brutal-shadow-lg: 8px 8px 0px #DC143C;
+  color-scheme: dark;
+}
+
+[data-theme="dark"] body,
+.dark body {
+  background-color: var(--brutal-canvas) !important;
+  color: var(--brutal-ink) !important;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px) !important;
+  background-size: 32px 32px;
+}
+
+[data-theme="dark"] .bg-white,
+.dark .bg-white {
+  background-color: var(--brutal-surface) !important;
+}
+
+[data-theme="dark"] .bg-lightest,
+.dark .bg-lightest,
+[data-theme="dark"] .bg-primary-lighter,
+.dark .bg-primary-lighter,
+[data-theme="dark"] .bg-gray-50,
+.dark .bg-gray-50,
+[data-theme="dark"] .bg-gray-100,
+.dark .bg-gray-100 {
+  background-color: var(--brutal-surface-2) !important;
+}
+
+[data-theme="dark"] .text-body,
+.dark .text-body,
+[data-theme="dark"] .text-gray-600,
+.dark .text-gray-600,
+[data-theme="dark"] .text-gray-700,
+.dark .text-gray-700 {
+  color: #D8E0F0 !important;
+}
+
+[data-theme="dark"] .text-dark,
+.dark .text-dark,
+[data-theme="dark"] .text-darker,
+.dark .text-darker,
+[data-theme="dark"] .text-darkest,
+.dark .text-darkest {
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .text-black:not([class*="bg-emerald"]):not([class*="bg-amber"]),
+.dark .text-black:not([class*="bg-emerald"]):not([class*="bg-amber"]) {
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .bg-primary,
+.dark .bg-primary,
+[data-theme="dark"] [data-slot="button"].bg-primary,
+.dark [data-slot="button"].bg-primary,
+[data-theme="dark"] [data-slot="badge"].bg-primary,
+.dark [data-slot="badge"].bg-primary {
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] [data-slot="button"]:not([class*="h-auto!"]),
+.dark [data-slot="button"]:not([class*="h-auto!"]) {
+  border-color: #FFFFFF !important;
+  box-shadow: var(--brutal-shadow-sm) !important;
+}
+
+[data-theme="dark"] [data-slot="button"]:not([class*="h-auto!"]):hover:not(:disabled),
+.dark [data-slot="button"]:not([class*="h-auto!"]):hover:not(:disabled) {
+  box-shadow: var(--brutal-shadow) !important;
+}
+
+[data-theme="dark"] [data-slot="button"]:not([class*="h-auto!"]):active:not(:disabled),
+.dark [data-slot="button"]:not([class*="h-auto!"]):active:not(:disabled) {
+  box-shadow: 1px 1px 0px #DC143C !important;
+}
+
+[data-theme="dark"] [data-theme-toggle="true"],
+.dark [data-theme-toggle="true"] {
+  background-color: #003893 !important;
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  box-shadow: 3px 3px 0px #DC143C !important;
+}
+
+[data-theme="dark"] [data-theme-toggle="true"]:hover,
+.dark [data-theme-toggle="true"]:hover {
+  background-color: #DC143C !important;
+  color: #FFFFFF !important;
+  box-shadow: 5px 5px 0px #FFFFFF !important;
+}
+
+[data-theme="dark"] [data-slot="card"],
+.dark [data-slot="card"] {
+  background-color: var(--brutal-surface) !important;
+  color: var(--brutal-ink) !important;
+  border-color: #FFFFFF !important;
+  box-shadow: var(--brutal-shadow) !important;
+}
+
+[data-theme="dark"] [data-slot="badge"],
+.dark [data-slot="badge"] {
+  border-color: #FFFFFF !important;
+  box-shadow: 2px 2px 0px #DC143C !important;
+}
+
+[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+[data-theme="dark"] select,
+[data-theme="dark"] textarea,
+.dark input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+.dark select,
+.dark textarea {
+  background-color: #061329 !important;
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  box-shadow: 3px 3px 0px #DC143C !important;
+}
+
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder,
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #9FB0CC !important;
+}
+
+[data-theme="dark"] header.relative,
+[data-theme="dark"] header > div[class*="rounded"],
+.dark header.relative,
+.dark header > div[class*="rounded"] {
+  border-color: #FFFFFF !important;
+  box-shadow: var(--brutal-shadow-lg) !important;
+}
+
+[data-theme="dark"] [role="dialog"] > div,
+.dark [role="dialog"] > div {
+  background-color: #0D1B36 !important;
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  box-shadow: 10px 10px 0px #DC143C !important;
+}
+
+[data-theme="dark"] [data-slot="accordion-item"],
+.dark [data-slot="accordion-item"] {
+  background-color: var(--brutal-surface) !important;
+  border-color: #FFFFFF !important;
+  box-shadow: 4px 4px 0px #DC143C !important;
+}
+
+[data-theme="dark"] table,
+.dark table {
+  border-color: #FFFFFF !important;
+}
+
+[data-theme="dark"] th,
+.dark th {
+  border-bottom-color: #FFFFFF !important;
+}
+
+[data-theme="dark"] footer,
+.dark footer {
+  border-top-color: #DC143C !important;
+}
+
+[data-theme="dark"] aside[aria-hidden],
+.dark aside[aria-hidden] {
+  background-color: #071022 !important;
+  color: #FFFFFF !important;
+  border-left-color: #FFFFFF !important;
+  box-shadow: -8px 0px 0px #DC143C !important;
+}
+
+[data-theme="dark"] .shadow-sm,
+[data-theme="dark"] .shadow,
+[data-theme="dark"] .shadow-md,
+.dark .shadow-sm,
+.dark .shadow,
+.dark .shadow-md {
+  box-shadow: var(--brutal-shadow-sm) !important;
+}
+
+[data-theme="dark"] .shadow-lg,
+[data-theme="dark"] .shadow-xl,
+.dark .shadow-lg,
+.dark .shadow-xl {
+  box-shadow: var(--brutal-shadow) !important;
+}
+
+[data-theme="dark"] .shadow-2xl,
+.dark .shadow-2xl {
+  box-shadow: var(--brutal-shadow-lg) !important;
+}
+
+[data-theme="dark"] .border-lighter,
+.dark .border-lighter,
+[data-theme="dark"] .border-black,
+.dark .border-black {
+  border-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+[data-theme="dark"] .aspect-video,
+[data-theme="dark"] .aspect-square,
+[data-theme="dark"] .aspect-\[4\/3\],
+.dark .aspect-video,
+.dark .aspect-square,
+.dark .aspect-\[4\/3\] {
+  border-color: #FFFFFF !important;
+}

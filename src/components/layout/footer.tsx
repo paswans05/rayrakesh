@@ -45,10 +45,10 @@ export default function Footer({ className }: FooterProps) {
   const pathname = usePathname();
   if (pathname?.startsWith("/admin")) return null;
   return (
-    <footer className={cn("relative rounded-(--radius) mx-(--page-gap) mb-(--page-gap)", className)}>
+    <footer className={cn("relative isolate overflow-hidden bg-darker text-white rounded-(--radius) mx-(--page-gap) mb-(--page-gap)", className)}>
       <div className="absolute inset-0 -z-10 overflow-hidden pointer-events-none rounded-[inherit]">
         <Image src={footerBg} width={1920} height={944} alt="Background" className="absolute inset-0 object-cover object-top w-full h-full" />
-        <div className="absolute inset-0 bg-darker/87"></div>
+        <div className="absolute inset-0 bg-darker/90"></div>
       </div>
 
       <div className="flex flex-wrap xl:flex-nowrap">

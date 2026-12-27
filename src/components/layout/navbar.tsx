@@ -17,6 +17,7 @@ import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import { useNavbar } from "@/context/navbar-context";
 import { useLanguage } from "@/context/language-context";
 import { LanguageSwitcher } from "@/components/ui/language-switcher";
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 interface NavLinkProps {
   href: string;
   icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
@@ -546,6 +547,7 @@ export default function Menubar({
                 <nav className="hidden lg:flex items-center self-center w-full py-5.5" >
                   <NavContent className="flex items-center mx-auto gap-3 lg:gap-6 xl:gap-10" onNavigate={closeMobile} />
                   <div className="flex items-center gap-3">
+                    <ThemeToggle variant="navbar" />
                     <LanguageSwitcher variant="navbar" />
                     {pathname?.startsWith("/marathon") ? (
                       <Button
@@ -590,6 +592,7 @@ export default function Menubar({
       <aside className={drawerStyle({ open: mobileOpen })} aria-hidden={!mobileOpen} >
         <nav className="px-6 pb-10 pt-10 flex flex-1 flex-col">
           <NavContent className="flex flex-1 flex-col gap-1" onNavigate={closeMobile} />
+          <ThemeToggle variant="drawer" />
           <LanguageSwitcher variant="drawer" />
           {pathname?.startsWith("/marathon") ? (
             <Button

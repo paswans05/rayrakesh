@@ -8,16 +8,16 @@ interface CardProps extends React.ComponentProps<"div"> {
 }
 
 const cardVariants = cva(
-    "group/card flex flex-col border overflow-hidden rounded-xl",
+    "group/card flex flex-col border-3 border-black overflow-hidden rounded-none shadow-[5px_5px_0px_#000]",
     {
         variants: {
             variant: {
-                default: "bg-card text-card-foreground",
-                light: "bg-card-light text-card-foreground",
-                translucent: "bg-white/8 border-white/12 backdrop-blur-[4px]",
-                bordered: "border border-border bg-card text-card-foreground",
-                shadow: "bg-card text-card-foreground shadow-md",
-                "shadow-sm": "bg-card text-card-foreground shadow-sm",
+                default: "bg-white text-black",
+                light: "bg-primary-lighter text-black",
+                translucent: "bg-darker text-white border-black",
+                bordered: "border-3 border-black bg-white text-black",
+                shadow: "bg-white text-black shadow-[8px_8px_0px_#000]",
+                "shadow-sm": "bg-white text-black shadow-[3px_3px_0px_#000]",
             },
             size: {
                 default: "p-6",
