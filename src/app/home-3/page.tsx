@@ -12,7 +12,11 @@ import { NavbarConfig } from "@/context/navbar-context";
 
 export const metadata: Metadata = {
   title: "Rakesh Ray | Community Leadership & Marathon",
-  description: "Official portal of Rakesh Ray — Politician, social worker, and organizer of the 15 KM Rakesh Marathon in Parsa, Nepal.",
+  description: "Official portal of Rakesh Ray — Politician, social worker, and organizer of the 15 KM Rakesh Marathon in Parsa, Sarlahi, Nepal.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function HomeThree() {

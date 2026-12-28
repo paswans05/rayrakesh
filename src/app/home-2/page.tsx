@@ -12,6 +12,10 @@ import Blog from "@/components/sections/blog";
 export const metadata: Metadata = {
   title: "Rakesh Ray | Public Service & Vision",
   description: "Official portal of Rakesh Ray — Politician, social worker, and community builder in Parsa, Sarlahi, Madhesh Province, Nepal.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function HomeTwo() {
